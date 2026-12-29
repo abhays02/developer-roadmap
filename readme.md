@@ -142,7 +142,7 @@ git clone --depth=1 https://github.com/kamranahmedse/developer-roadmap.git
 - Discuss ideas in issues
 - Spread the word
 
-## Thanks to all contributors ❤
+## Thanks to all contributors
 
  <a href = "https://github.com/kamranahmedse/developer-roadmap/graphs/contributors">
    <img src = "https://contrib.rocks/image?repo=kamranahmedse/developer-roadmap"/>
